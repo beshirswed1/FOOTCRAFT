@@ -1,7 +1,6 @@
 import Carousel from '../../Carousel/Carousel.jsx'
 import React from 'react';
 import Styles from './home.module.css'
-import sprayVideo from '../../../assets/goal.mp4';
 import Products from "./ProductsPage.jsx"; // صفحة المنتجات
 import TextType from '../../TextAnimations/TextType/TextType.jsx';
 import { Link } from "react-router-dom";
@@ -22,17 +21,7 @@ return(
 
     <section className={Styles.sectionReset}> {/* امسح أي بوردر قديم للـ section */}
       <div className={Styles.box}>
-        <video
-          className={Styles.bgVideo}
-          src={sprayVideo}
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          poster="/assets/spray-poster.jpg" /* اختياري: صورة بوستر لوقت التحميل */
-          aria-hidden="true"
-        />
+
         <div className={Styles.overlay} />
         <div className={Styles.content}>
           <h1 className={Styles.h}>footcraft</h1>
